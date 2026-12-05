@@ -15,4 +15,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Math
+|  |
+| ------- |
+| [0326-power-of-three](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0326-power-of-three) |
+## Recursion
+|  |
+| ------- |
+| [0326-power-of-three](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0326-power-of-three) |
 <!---LeetCode Topics End-->
