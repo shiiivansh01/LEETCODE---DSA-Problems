@@ -32,4 +32,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0231-power-of-two](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0342-power-of-four) |
+## Array
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0088-merge-sorted-array) |
+## Two Pointers
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0088-merge-sorted-array) |
+## Sorting
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0088-merge-sorted-array) |
 <!---LeetCode Topics End-->
