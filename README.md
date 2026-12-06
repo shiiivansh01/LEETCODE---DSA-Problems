@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0242-valid-anagram) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Stack
 |  |
@@ -46,8 +47,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0242-valid-anagram) |
 ## Hash Table
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
