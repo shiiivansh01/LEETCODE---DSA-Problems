@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0202-happy-number](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0231-power-of-two) |
+| [0263-ugly-number](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0263-ugly-number) |
 | [0326-power-of-three](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0342-power-of-four) |
 | [0507-perfect-number](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0507-perfect-number) |
