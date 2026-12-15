@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0342-power-of-four) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0088-merge-sorted-array) |
+| [0202-happy-number](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0344-reverse-string) |
 ## Sorting
 |  |
@@ -54,6 +56,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0242-valid-anagram) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
