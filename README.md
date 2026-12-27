@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0344-reverse-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1929-concatenation-of-array](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/1929-concatenation-of-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -30,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0367-valid-perfect-square) |
 | [0507-perfect-number](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0507-perfect-number) |
+| [3894-traffic-signal-color](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
