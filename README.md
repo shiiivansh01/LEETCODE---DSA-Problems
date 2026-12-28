@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0367-valid-perfect-square) |
 | [0507-perfect-number](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0507-perfect-number) |
+| [0628-maximum-product-of-three-numbers](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [3894-traffic-signal-color](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0217-contains-duplicate](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0268-missing-number) |
+| [0628-maximum-product-of-three-numbers](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [1929-concatenation-of-array](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/1929-concatenation-of-array) |
 ## Two Pointers
 |  |
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0268-missing-number) |
+| [0628-maximum-product-of-three-numbers](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0628-maximum-product-of-three-numbers) |
 ## Hash Table
 |  |
 | ------- |
