@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0344-reverse-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3894-traffic-signal-color](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/3894-traffic-signal-color) |
 ## Stack
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/0268-missing-number) |
+| [1796-second-largest-digit-in-a-string](https://github.com/shiiivansh01/LEETCODE---DSA-Problems/tree/master/1796-second-largest-digit-in-a-string) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
